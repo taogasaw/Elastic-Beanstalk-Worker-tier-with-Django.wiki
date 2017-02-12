@@ -12,8 +12,6 @@ AWSのElastic Beanstalkを使って、タスクを定期実行するシステム
 ## 環境概要
 * AWS Elastic Beanstalk Worker環境  
 * Python 3.4 + Django  
-* Postgres 9.6  
-インフラの全体構成やリポジトリについてや、Elastic Beanstalkをいじるコマンドについては、このリポジトリのwikiにまとめる
 
 ## 初期環境構築手順(Mac or Linux)
 前提として、下記が設定済みとして話をすすめる
