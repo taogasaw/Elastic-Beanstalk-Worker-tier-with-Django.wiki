@@ -13,7 +13,6 @@ AWSのElastic Beanstalkを使って、タスクを定期実行するシステム
 * AWS Elastic Beanstalk Worker環境  
 * Python 3.4 + Django  
 
-## 初期環境構築手順(Mac or Linux)
-前提として、下記が設定済みとして話をすすめる
+## 前提(Mac or Linux)
 * git環境
 * AWSのACCESS/SECRET KEY
