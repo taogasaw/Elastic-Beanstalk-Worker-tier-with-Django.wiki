@@ -1,4 +1,4 @@
-# Elastic-Beanstalk-Worker-tier-with-Djangoについて
+# 本チュートリアルについて
 AWSのElastic Beanstalk(以下eb)を使って、タスクを定期実行するシステムを、Python + Djangoを使って作る。  
 サービス・システムの背後で動かすアプリケーションサーバーを作って、長期的に運用していく上でよく問題になるのは、
 
