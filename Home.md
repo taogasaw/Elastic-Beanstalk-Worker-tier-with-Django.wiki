@@ -39,4 +39,5 @@ ebのワーカー環境はWebをベースにしたタスク処理の発想なの
 
 ## 前提(Mac or Linux)
 * git環境
+* sqlite
 * AWSのACCESS/SECRET KEY
